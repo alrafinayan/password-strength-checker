@@ -1,0 +1,10 @@
+{
+  "name": "password-strength-checker",
+  "version": "1.0.0",
+  "description": "Offline password strength checker with clear feedback on how to make a password stronger.",
+  "main": "src/checker.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["password", "security", "javascript"],
+  "author": "Al Rafi Nayan",
+  "license": "MIT"
+}
